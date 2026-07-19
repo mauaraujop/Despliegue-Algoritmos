@@ -1,0 +1,10 @@
+.venv/
+despliegue_pract/
+__pycache__/
+.ipynb_checkpoints/
+.env
+Datasets.tar
+Datasets/
+mlartifacts/
+mlruns/
+mlflow.db
